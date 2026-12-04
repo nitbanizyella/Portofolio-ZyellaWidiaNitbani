@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio Zyella Widia Nitbani">
+  <title>Zyella Widia Nitbani | Personal Portfolio</title>
+
+  <!-- Bootstrap 5: grid dan komponen responsif -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><span class="brand-mark">z.</span> zyella<span class="brand-dot">.</span></a>
+
+      <div class="nav-actions order-lg-3">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema" title="Ganti tema">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <button class="navbar-toggler" type="button" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">"Aku"</a></li>
+           <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Hobby</a></li>
+          <li class="nav-item"><a class="nav-link contact-nav" href="#contact">Contact <i class="bi bi-arrow-up-right"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-section section-pad" id="home">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 reveal">
+            <div class="eyebrow"><span class="status-dot"></span> Welcome to... "hal hal tentang Zyella" ^^</div>
+            <p class="hero-kicker">HELLO THERE!, I'M</p>
+            <h1 class="hero-title">Zyella Widia<br><span>Nitbani.</span></h1>
+            <h2 class="hero-subtitle">People say i'am a <span id="typedText">Informatics Student</span><span class="typing-cursor">|</span></h2>
+            <p class="hero-description">Kalau kata GPT aku tuh..."Kamu adalah seseorang yang punya hati lembut, rasa ingin tahu yang besar, ambisi untuk berkembang, tetapi terkadang masih suka meragukan dirinya sendiri. Kamu juga pribadi yang perhatian, ekspresif, penuh mimpi, dan senang mempelajari hal-hal baru. Meski terkadang overthinking dan kurang percaya diri, kamu selalu punya keinginan untuk belajar, mencoba, dan menjadi versi terbaik dari dirimu sendiri.🌷"... Heheheh</p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-lavender">Kepoin yukkss <i class="bi bi-arrow-up-right"></i></a>
+              <a href="#contact" class="btn btn-outline-lavender">Let's Talk</a>
+            </div>
+            <div class="hero-socials">
+              <span>Find me on</span>
+              <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="mailto:your.email@example.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal">
+            <div class="hero-art">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <div class="profile-card">
+                <div class="profile-sparkle sparkle-one">✦</div>
+                <div class="profile-sparkle sparkle-two">✧</div>
+                <div class="avatar-circle">
+                <img src="jell/jeii1.jpg" alt="Foto Profil">
+                </div>
+                <div class="profile-caption">
+                  <span class="caption-small">KATA KATA GUEH</span>
+                  <strong>Trust the Process<br>& Enjoy the Results ✨</strong>
+                </div>
+              <span class="floating-star star-a">✦</span>
+              <span class="floating-star star-b">✧</span>
+              <span class="floating-star star-c">✷</span>
+            </div>
+          </div>
+        </div>
+        <a href="#about" class="scroll-hint"><span></span> Scroll to explore</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section-pad about-section" id="about">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <span class="section-label">AYOK KENAL LEBIH DEKET SAMA AKU!</span>
+          <h2>A little bit <span>about me</span></h2>
+          <p>Small steps every day can lead to beautiful things.</p>
+        </div>
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-5 reveal">
+            <div class="about-visual">
+              <div class="about-initial">Z<span>.</span></div>
+              <div class="about-note"><i class="bi bi-stars"></i> Jangan lupa Bersyukur, dan BAHAGIA^^</div>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal">
+            <div class="about-copy">
+              <h3>Hi, nice to meet you! <span>♡</span></h3>
+              <p>Namaku Zyella Widia Nitbani. Saat ini aku sedang menempuh pendidikan di bidang Teknik Informatika. Aku tertarik pada dunia teknologi, khususnya pengembangan website dan bagaimana sebuah desain dapat memberikan pengalaman yang nyaman bagi penggunanya.</p>
+              <p>Bagiku, proses belajar bukan tentang harus langsung sempurna, tetapi tentang terus mencoba, memperbaiki kesalahan, dan berkembang sedikit demi sedikit.</p>
+              <div class="info-grid">
+                <div><small>EDUCATION</small><strong>Universitas Nurtanio</strong></div>
+                <div><small>MAJOR</small><strong>Teknik Informatika</strong></div>
+                <div><small>INTEREST</small><strong>Web Development</strong></div>
+                <div><small>BASED IN</small><strong>Bandung, Indonesia</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Education-->
+    <section id="education" class="education-section">
+    <div class="container">
+
+        <!-- Judul Section -->
+        <div class="education-heading">
+            <span class="education-subtitle">MY JOURNEY</span>
+            <h2>Education Journey</h2>
+            <p>
+                Every step has a story to tell.
+                Here's a little journey of my education ♡
+            </p>
+        </div>
+
+        <!-- Timeline Pendidikan -->
+        <div class="education-timeline">
+
+            <!-- SD -->
+            <div class="education-item">
+                <div class="education-dot">
+                    <i class="bi bi-book"></i>
+                </div>
+
+                <div class="education-card">
+                    <span class="education-year">[Tahun masuk – lulus]</span>
+                    <h3>Elementary School</h3>
+                    <h4>Nama Sekolah SD</h4>
+                    <p>
+                        Awal perjalanan pendidikanku.
+                        Di sini aku mulai belajar banyak hal,
+                        mengenal teman baru, dan mendapatkan
+                        pengalaman pertama di dunia sekolah.
+                    </p>
+                    <span class="education-level">PRIMARY EDUCATION</span>
+                    <!-- Tombol Galeri SD -->
+                    <button class="education-gallery-btn
+                            "onclick="openEducationGallery('sd')">
+                            See Memories <i class="bi bi-images"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- SMP -->
+            <div class="education-item">
+                <div class="education-dot">
+                    <i class="bi bi-pencil"></i>
+                </div>
+
+                <div class="education-card">
+                    <span class="education-year">[Tahun masuk – lulus]</span>
+                    <h3>Junior High School</h3>
+                    <h4>Nama Sekolah SMP</h4>
+                    <p>
+                        Masa ketika aku mulai mengenal lebih banyak
+                        pengalaman, membangun pertemanan, dan
+                        belajar menjadi pribadi yang lebih mandiri.
+                    </p>
+                    <span class="education-level">JUNIOR HIGH SCHOOL</span>
+                    <!-- Tombol Galeri SMP -->
+                    <button class="education-gallery-btn
+                            "onclick="openEducationGallery('smp')">
+                            See Memories <i class="bi bi-images"></i>
+                </div>
+            </div>
+
+            <!-- SMA -->
+            <div class="education-item">
+                <div class="education-dot">
+                    <i class="bi bi-mortarboard"></i>
+                </div>
+
+                <div class="education-card">
+                    <span class="education-year">[Tahun masuk – lulus]</span>
+                    <h3>Senior High School</h3>
+                    <h4>Nama Sekolah SMA</h4>
+                    <p>
+                        Masa penuh cerita, pengalaman, dan
+                        pembelajaran baru. Dari sini aku mulai
+                        mempersiapkan diri untuk melangkah ke
+                        jenjang pendidikan berikutnya.
+                    </p>
+                    <span class="education-level">HIGH SCHOOL</span>
+                    <!-- Tombol Galeri SMA -->
+                    <button class="education-gallery-btn
+                            "onclick="openEducationGallery('sma')">
+                            See Memories <i class="bi bi-images"></i>
+                </div>
+            </div>
+
+            <!-- KULIAH -->
+            <div class="education-item">
+                <div class="education-dot">
+                    <i class="bi bi-mortarboard-fill"></i>
+                </div>
+
+                <div class="education-card">
+                    <span class="education-year">2024 – Present</span>
+                    <h3>University</h3>
+                    <h4>Universitas Nurtanio Bandung</h4>
+                    <p>
+                        Saat ini aku sedang menempuh pendidikan
+                        di Program Studi Teknik Informatika.
+                        Di sini aku terus belajar, mengembangkan
+                        kemampuan, dan mengenal lebih jauh dunia
+                        teknologi.
+                    </p>
+                    <span class="education-level">INFORMATICS ENGINEERING</span>
+                    <span class="education-current">Currently Studying ♡</span>
+                    <!-- Tombol Galeri KULIAH -->
+                    <button class="education-gallery-btn
+                            "onclick="openEducationGallery('kuliah')">
+                            See Memories <i class="bi bi-images"></i>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+<!-- ===== ORGANIZATIONAL JOURNEY ===== -->
+
+<div class="organization-section">
+
+    <div class="education-heading">
+        <span class="education-subtitle">BEYOND THE CLASSROOM</span>
+        <h2>PERJALANAN ORGANISASI AKU</h2>
+        <p>
+            Bertumbuh, Belajar, dan menciptakan kenangan♡.. Asekkk 
+        </p>
+    </div>
+
+    <!-- Organization Cards -->
+    
+<!-- Organization Cards -->
+<div class="organization-cards">
+
+    <!-- HIMA -->
+    <div class="organization-card">
+        <div class="organization-icon">
+            <i class="bi bi-people-fill"></i>
+        </div>
+
+        <h3>HMIF</h3>
+        <p>Himpunan Mahasiswa Informatika</p>
+
+        <span class="organization-period">
+            2025 – Present
+        </span>
+
+        <div class="organization-buttons">
+
+            <button class="organization-btn"
+                    onclick="openOrganization('hima', 'journey')">
+                <i class="bi bi-clock-history"></i>
+                Lihat Pengalaman
+            </button>
+
+            <button class="organization-btn"
+                    onclick="openOrganization('hima', 'memories')">
+                <i class="bi bi-images"></i>
+                Dokumentasinya hehe
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- BEM -->
+    <div class="organization-card">
+        <div class="organization-icon">
+            <i class="bi bi-building"></i>
+        </div>
+
+        <h3>BEM FIKI</h3>
+        <p>Badan Eksekutif Mahasiswa Fakultas Ilmu Komputer dan Informatika</p>
+
+        <span class="organization-period">
+            2025 – Present
+        </span>
+
+        <div class="organization-buttons">
+
+            <button class="organization-btn"
+                    onclick="openOrganization('bem', 'journey')">
+                <i class="bi bi-clock-history"></i>
+                Lihat Pengalaman
+            </button>
+
+            <button class="organization-btn"
+                    onclick="openOrganization('bem', 'memories')">
+                <i class="bi bi-images"></i>
+                Dokumentasinya hehe
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- PMK -->
+    <div class="organization-card">
+        <div class="organization-icon">
+            <i class="bi bi-heart-fill"></i>
+        </div>
+
+        <h3>PMK</h3>
+        <p>Persekutuan Mahasiswa Kristen</p>
+
+        <span class="organization-period">
+            2024 – Present
+        </span>
+
+        <div class="organization-buttons">
+
+            <button class="organization-btn"
+                    onclick="openOrganization('pmk', 'journey')">
+                <i class="bi bi-clock-history"></i>
+                Lihat pengalaman
+            </button>
+
+            <button class="organization-btn"
+                    onclick="openOrganization('pmk', 'memories')">
+                <i class="bi bi-images"></i>
+                Dokumentasinya heheh
+            </button>
+
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+    <!-- Skills -->
+    <section class="section-pad skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <span class="section-label">WHAT I CAN DO</span>
+          <h2>My creative <span>toolbox</span></h2>
+          <p>Things I'm learning and practicing along the way.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-filetype-html"></i></div><h3>HTML</h3><p>Web Structure</p><div class="skill-line"><span style="width:75%"></span></div></div></div>
+          <div class="col-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-filetype-css"></i></div><h3>CSS</h3><p>Web Styling</p><div class="skill-line"><span style="width:68%"></span></div></div></div>
+          <div class="col-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-filetype-js"></i></div><h3>JavaScript</h3><p>Web Interaction</p><div class="skill-line"><span style="width:48%"></span></div></div></div>
+          <div class="col-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-code-slash"></i></div><h3>Java</h3><p>Programming</p><div class="skill-line"><span style="width:55%"></span></div></div></div>
+        </div>
+        <p class="skill-disclaimer text-center">*Persentase merupakan ilustrasi tingkat kepercayaan diri, silakan sesuaikan dengan kemampuan sebenarnya.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section-pad projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <span class="section-label">SELECTED WORKS</span>
+          <h2>Things I've <span>created</span></h2>
+          <p>A collection of projects and learning experiences.</p>
+        </div>
+        <div class="project-filters reveal" role="group" aria-label="Filter proyek">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="programming">Programming</button>
+          <button class="filter-btn" data-filter="data">Data</button>
+        </div>
+        <div class="row g-4" id="projectGrid">
+          <div class="col-md-6 col-lg-4 project-item reveal" data-category="web">
+            <article class="project-card">
+              <div class="project-cover cover-one"><i class="bi bi-window-sidebar"></i><span>01 / WEB DESIGN</span></div>
+              <div class="project-content"><span class="project-type">WEB DEVELOPMENT</span><h3>Personal Portfolio</h3><p>Website personal untuk memperkenalkan profil, kemampuan, dan karya.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 project-item reveal" data-category="programming">
+            <article class="project-card">
+              <div class="project-cover cover-two"><i class="bi bi-phone"></i><span>02 / MOBILE APP</span></div>
+              <div class="project-content"><span class="project-type">ANDROID DEVELOPMENT</span><h3>Form Mahasiswa</h3><p>Aplikasi form sederhana untuk menginput data mahasiswa menggunakan Android Studio.</p><div class="project-tags"><span>Java</span><span>XML</span><span>Android</span></div></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 project-item reveal" data-category="data">
+            <article class="project-card">
+              <div class="project-cover cover-three"><i class="bi bi-bar-chart-line"></i><span>03 / DATA ANALYSIS</span></div>
+              <div class="project-content"><span class="project-type">DATA ANALYSIS</span><h3>Data Exploration</h3><p>Eksplorasi dan visualisasi data untuk menemukan informasi dari sebuah dataset.</p><div class="project-tags"><span>Python</span><span>Pandas</span><span>Colab</span></div></div>
+            </article>
+          </div>
+        </div>
+        <p class="project-note text-center">Project cards di atas adalah contoh awal. Ganti dengan proyek yang benar-benar pernah kamu kerjakan.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section-pad contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-7">
+              <span class="section-label">SAY HELLO</span>
+              <h2>Have a project in mind?<br><span>Let's make it happen.</span></h2>
+              <p>Terbuka untuk bertukar ide, belajar bersama, dan membangun hal-hal menarik.</p>
+            </div>
+            <div class="col-lg-5">
+              <form id="contactForm" class="contact-form">
+                <label for="visitorName">Your name</label>
+                <input type="text" id="visitorName" placeholder="Nama kamu" required>
+                <label for="visitorEmail">Your email</label>
+                <input type="email" id="visitorEmail" placeholder="email@example.com" required>
+                <label for="visitorMessage">Message</label>
+                <textarea id="visitorMessage" rows="3" placeholder="Write something nice..." required></textarea>
+                <button type="submit" class="btn btn-lavender w-100">Send a message <i class="bi bi-send"></i></button>
+                <small class="form-hint">Tombol ini akan membuka aplikasi email, bukan mengirim ke server.</small>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- EDUCATION PHOTO GALLERY -->
+<div class="education-modal" id="educationModal">
+
+    <div class="education-modal-content">
+
+        <button class="education-modal-close"
+                onclick="closeEducationGallery()">
+            &times;
+        </button>
+
+        <span class="education-subtitle">LITTLE MEMORIES</span>
+
+        <h2 id="galleryTitle">My Memories ♡</h2>
+
+        <p id="galleryDescription">
+            A collection of little moments.
+        </p>
+
+        <div class="education-photo-grid" id="galleryPhotos">
+            <!-- Foto akan dimunculkan melalui JavaScript -->
+        </div>
+    </div>
+</div>
+
+
+<!-- ===== ORGANIZATION MODAL ===== -->
+
+
+<div class="organization-modal" id="organizationModal">
+
+    <div class="organization-modal-content">
+
+        <button class="organization-modal-close"
+                onclick="closeOrganization()">
+            &times;
+        </button>
+
+        <span class="education-subtitle">
+            MY ORGANIZATIONAL EXPERIENCE
+        </span>
+
+        <h2 id="organizationTitle">My Organization</h2>
+
+        <p id="organizationDescription"></p>
+
+
+        <!-- JOURNEY VIEW -->
+        <div id="organizationJourneyView">
+
+            <div class="organization-timeline"
+                 id="organizationTimeline"></div>
+
+            <div class="organization-activities">
+                <h3>Activities & Events ♡</h3>
+
+                <div id="organizationActivities"
+                     class="organization-activity-list"></div>
+            </div>
+
+        </div>
+
+
+        <!-- MEMORIES VIEW -->
+        <div id="organizationMemoriesView"
+             style="display: none;">
+
+            <div class="organization-gallery-section">
+                <h3>Little Memories ♡</h3>
+
+                <p>Some moments worth remembering.</p>
+
+                <div class="organization-photo-grid"
+                     id="organizationPhotos"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p>© <span id="year"></span> Zyella Widia Nitbani. Made with <i class="bi bi-heart-fill"></i> & curiosity.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
