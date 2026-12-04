@@ -102,9 +102,15 @@ a { text-decoration: none; }
 .section-heading h2 { font-family: "Playfair Display", serif; font-size: clamp(2.2rem, 4vw, 3rem); margin: 10px 0; }
 .section-heading p { color: var(--muted); }
 .about-section { background: var(--surface); }
-.about-visual { min-height: 340px; border-radius: 28px; background: linear-gradient(140deg, #eee5ff, #d5c2fb); display: grid; place-items: center; position: relative; overflow: hidden; }
-.about-visual::before, .about-visual::after { content: "✦"; position: absolute; color: rgba(255,255,255,.7); font-size: 4rem; }
-.about-visual::before { top: 20px; left: 35px; }.about-visual::after { bottom: 20px; right: 35px; }
+.about-visual::before {
+    top: 20px;
+    left: 35px;
+}
+
+.about-visual::after {
+    bottom: 20px;
+    right: 35px;
+}
 .about-initial { font-family: "Playfair Display", serif; font-size: 12rem; color: rgba(255,255,255,.9); text-shadow: 0 15px 35px rgba(91,63,143,.12); }
 .about-initial span { color: #9b7bd5; }
 .about-note { position: absolute; bottom: 22px; background: rgba(255,255,255,.85); color: #70569e; border-radius: 30px; padding: 10px 15px; font-size: .75rem; }
@@ -1390,4 +1396,18 @@ a { text-decoration: none; }
     80% {
         transform: rotate(2deg);
     }
+}
+
+/* Efek foto goyang saat diklik */
+.about-visual .avatar-circle.shake {
+    animation: photoShake 0.5s ease;
+}
+
+@keyframes photoShake {
+    0%   { transform: rotate(0deg); }
+    20%  { transform: rotate(-5deg); }
+    40%  { transform: rotate(5deg); }
+    60%  { transform: rotate(-4deg); }
+    80%  { transform: rotate(4deg); }
+    100% { transform: rotate(0deg); }
 }

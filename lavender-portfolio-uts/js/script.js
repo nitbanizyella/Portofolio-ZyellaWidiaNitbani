@@ -655,3 +655,17 @@ if (profileCard) {
         this.classList.add("shake");
     });
 }
+
+// Efek goyang saat foto About diklik
+const aboutPhoto = document.querySelector(".about-visual .avatar-circle");
+
+if (aboutPhoto) {
+    aboutPhoto.addEventListener("click", function () {
+        aboutPhoto.classList.remove("shake");
+
+        // Memulai ulang animasi setiap kali diklik
+        void aboutPhoto.offsetWidth;
+
+        aboutPhoto.classList.add("shake");
+    });
+}
